@@ -1,2 +1,2 @@
 # System-Password
-Criador de senhas e gerenciador de senhas!
+Secure password manager built with Electron.
